@@ -7,10 +7,10 @@ import lombok.extern.slf4j.Slf4j;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.context.ActiveProfiles;
 import wo1261931780.testMybatisFlex.domain.TbAccount;
 import wo1261931780.testMybatisFlex.mapper.TbAccountMapper;
 
-import static wo1261931780.testMybatisFlex.dto.table.AccountTableDef.ACCOUNT;
 
 /**
  * Created by Intellij IDEA.
@@ -22,6 +22,7 @@ import static wo1261931780.testMybatisFlex.dto.table.AccountTableDef.ACCOUNT;
  * @Description
  */
 @SpringBootTest
+@ActiveProfiles("test")
 @Slf4j
 class MybatisFlexTestApplicationTests {
 
@@ -48,6 +49,7 @@ class MybatisFlexTestApplicationTests {
 		// account.setBirthday(null);
 		TbAccount entity = UpdateWrapper.of(account).setRaw(TbAccount::getBirthday, "now()").toEntity();
 		accountMapper.insert(entity);
+		org.junit.jupiter.api.Assertions.assertNotNull(entity.getId());
 	}
 	@Test
 	void deleteOne(){

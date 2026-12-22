@@ -27,7 +27,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Table(value = "test_technical.tb_account")
 public class TbAccount implements Serializable {
-    @Id(value = "id", keyType = KeyType.Sequence)
+    @Id(value = "id", keyType = KeyType.Auto)
     @Schema(description = "")
     private Integer id;
 
