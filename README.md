@@ -1,8 +1,8 @@
 # 🔧 test-MybatisFlex - MyBatis-Flex测试项目
 
-![Java](https://img.shields.io/badge/Java-17+-orange?logo=java)
+![Java](https://img.shields.io/badge/Java-25-orange?logo=java)
 ![MyBatis-Flex](https://img.shields.io/badge/MyBatis--Flex-1.x-brightgreen?logo=mybatis)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?logo=springboot)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2.1-brightgreen?logo=springboot)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0+-blue?logo=mysql)
 ![License](https://img.shields.io/badge/License-AGPL--3.0-blue)
 
@@ -59,7 +59,7 @@ graph TB
 
 ### 环境要求
 
-- JDK 17+
+- JDK 25
 - Maven 3.6+
 - MySQL 8.0+
 
